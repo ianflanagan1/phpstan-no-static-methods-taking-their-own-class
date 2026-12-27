@@ -1,0 +1,50 @@
+{
+    "name": "ianflanagan1/phpstan-no-static-methods-taking-their-own-class",
+    "description": "PHPStan rule reporting a static method that takes a value of its own class, which an instance method would be called on",
+    "type": "phpstan-extension",
+    "license": "MIT",
+    "keywords": [
+        "phpstan",
+        "phpstan-extension",
+        "phpstan-rule",
+        "static methods",
+        "static analysis"
+    ],
+    "authors": [
+        {
+            "name": "Ian Flanagan"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "phpstan/phpstan": "^2.4"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.32",
+        "nikic/php-parser": "^5.6",
+        "phpunit/phpunit": "^12.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "IanFlanagan\\PhpstanRules\\NoStaticMethodsTakingTheirOwnClass\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "IanFlanagan\\PhpstanRules\\NoStaticMethodsTakingTheirOwnClass\\Tests\\": "tests/"
+        },
+        "classmap": [
+            "tests/data/"
+        ]
+    },
+    "extra": {
+        "phpstan": {
+            "includes": [
+                "rules.neon"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
